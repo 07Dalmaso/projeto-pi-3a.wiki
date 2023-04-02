@@ -1,4 +1,4 @@
-Segunda parte
+Primeira parte:
 
     1-git checkout master
 
